@@ -44,3 +44,6 @@ npm run build
 ## Notes
 
 The dashboard is designed to be a starting point. If you want, I can extend it with search, filters, bookmarks, market detail routes, or authenticated user watchlists.
+
+
+![alt text](image.png)
